@@ -1,0 +1,26 @@
+# Abhängigkeiten von Paketmanagern
+node_modules/
+vendor/
+
+# Log-Dateien
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporäre Dateien von Editoren
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# Betriebssystem-spezifische Dateien
+.DS_Store
+Thumbs.db
+
+# Build- oder Ausgabeverzeichnisse
+dist/
+build/
+
+# Umgebungsdateien mit sensiblen Daten
+.env
